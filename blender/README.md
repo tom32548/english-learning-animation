@@ -1,17 +1,41 @@
 # Blender production notes
 
-This folder will contain Blender Python scripts and scene setup for the lessons.
+## First prototype: BALL
 
-## Current prototype requirements
+The script `lesson_01_ball.py` creates a simple stylized 3D blocking animatic:
+- a boy teacher and girl learner;
+- a colorful ball that gently bounces;
+- a small Dalmatian companion;
+- teaching text and timeline markers;
+- a camera and soft lighting.
 
-Before producing the final lesson video, we still need:
-- approved, reusable character artwork or rigged character models for the boy, girl, and dog;
-- a reusable picnic background and ball asset;
-- recorded or generated English narration;
-- a lip-sync plan for the speaking character.
+This is a **layout and motion prototype**, not the final character-matched video. The simple geometric characters do not yet reproduce the uploaded reference illustration exactly.
 
-Do not treat a placeholder scene as the finished teaching video. Character consistency and audio synchronization are required for the final output.
+## Run it
 
-## Running scripts
+1. Open Blender.
+2. Select the **Scripting** workspace.
+3. Click **Open**, choose `blender/lesson_01_ball.py`, then click **Run Script**.
+4. Switch to the Layout workspace and press **Numpad 0** for the camera view.
+5. Scrub the timeline to preview the gestures and ball bounce.
 
-Open Blender, switch to the Scripting workspace, load a lesson script, and run it. The exact Blender version and computer performance should be checked before rendering.
+The timeline is 600 frames at 24 fps (25 seconds). The script sets the render output to MPEG-4 at `//ball_lesson.mp4`.
+
+## Audio status
+
+The prototype intentionally does not invent or embed a voice recording. To finish the lesson, add a clear English narration track in Blender's Video Sequencer:
+- “Look! A ball!”
+- “Ball.”
+- “Repeat after me.”
+- “Ball! … Ball! … Ball!”
+- Girl: “Ball!”
+- “Very good!”
+
+Leave a short pause after the three models so children can repeat.
+
+## Next production pass
+
+1. Replace the geometric placeholders with the approved boy, girl, and dog designs.
+2. Add proper mouth shapes and synchronize them to narration.
+3. Add the narration track and render the final MP4 with audio.
+4. Check character consistency and pronunciation before publishing.
