@@ -20,9 +20,10 @@ scene.render.fps = 24
 scene.render.resolution_x = 1280
 scene.render.resolution_y = 720
 scene.render.resolution_percentage = 100
-scene.render.image_settings.file_format = 'FFMPEG'
-scene.render.ffmpeg.format = 'MPEG4'
-scene.render.filepath = '//ball_lesson.mp4'
+# Blender 5.0-compatible first pass: render an image sequence (PNG).
+# We will combine the PNG frames with narration into MP4 in a later step.
+scene.render.image_settings.file_format = 'PNG'
+scene.render.filepath = '//ball_lesson/frame_'
 scene.world.color = (0.12, 0.12, 0.12)
 
 def material(name, color, roughness=0.72):
