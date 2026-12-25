@@ -2,7 +2,7 @@
 
 ## First prototype: BALL
 
-The script `lesson_01_ball.py` creates a simple stylized 3D blocking animatic:
+The script `lesson_01_ball.py` creates a simple stylized 3D blocking animatic. It is updated for Blender 5.0 and uses PNG image-sequence output:
 - a boy teacher and girl learner;
 - a colorful ball that gently bounces;
 - a small Dalmatian companion;
@@ -19,7 +19,7 @@ This is a **layout and motion prototype**, not the final character-matched video
 4. Switch to the Layout workspace and press **Numpad 0** for the camera view.
 5. Scrub the timeline to preview the gestures and ball bounce.
 
-The timeline is 600 frames at 24 fps (25 seconds). The script sets the render output to MPEG-4 at `//ball_lesson.mp4`.
+The timeline is 600 frames at 24 fps (25 seconds). For compatibility with Blender 5.0, the script renders a PNG image sequence into a `ball_lesson` folder beside the .blend file. We will combine the frames and narration into an MP4 in a later step.
 
 ## Audio status
 
